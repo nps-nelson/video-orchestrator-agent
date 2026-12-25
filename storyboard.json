@@ -1,0 +1,62 @@
+{
+  "format": "9:16",
+  "targetDurationSec": 20,
+  "scenes": [
+    {
+      "sceneIndex": 1,
+      "durationSec": 5,
+      "mode": "t2v",
+      "continuityAnchors": [
+        "dark archival studio",
+        "golden seed icon",
+        "teal and coral accents",
+        "polished 3D motion design"
+      ],
+      "cameraMotion": "Slow push-in",
+      "voiceoverText": "Douze compétences orchestrent chaque vidéo, de l’idée initiale jusqu’à sa livraison.",
+      "promptWan21": "Twelve translucent folder-shaped tiles surrounding a small glowing golden seed icon; a dark archival studio with teal and coral accents; the tiles assemble into a precise circle around the seed; slow centered push-in; warm amber key light with cool teal rim light; polished cinematic 3D educational motion design, vertical 9:16."
+    },
+    {
+      "sceneIndex": 2,
+      "durationSec": 5,
+      "mode": "t2v",
+      "continuityAnchors": [
+        "dark archival studio",
+        "golden seed icon",
+        "teal and coral accents",
+        "polished 3D motion design"
+      ],
+      "cameraMotion": "Gentle downward tilt",
+      "voiceoverText": "Le storyboard découpe le récit et préserve la continuité des personnages.",
+      "promptWan21": "A neat vertical stack of storyboard cards with consistent miniature characters and settings, the golden seed icon glowing beside them; inside the same dark archival studio with teal and coral accents; one card unfolds into a clear sequence of matching frames; gentle downward camera tilt; soft amber light and cool teal highlights; polished cinematic 3D educational motion design, vertical 9:16."
+    },
+    {
+      "sceneIndex": 3,
+      "durationSec": 5,
+      "mode": "t2v",
+      "continuityAnchors": [
+        "dark archival studio",
+        "golden seed icon",
+        "teal and coral accents",
+        "polished 3D motion design"
+      ],
+      "cameraMotion": "Smooth lateral tracking shot",
+      "voiceoverText": "Chaque scène reçoit un prompt adapté ; les générateurs tournent en parallèle.",
+      "promptWan21": "Three luminous video-generation nodes connected by clean teal and coral paths, with the golden seed icon at the center; a dark archival studio; parallel light streams flow through the nodes as one route smoothly bypasses a dimmed node and rejoins the others; smooth lateral tracking shot; crisp amber and teal lighting; polished cinematic 3D educational motion design, vertical 9:16."
+    },
+    {
+      "sceneIndex": 4,
+      "durationSec": 5,
+      "mode": "t2v",
+      "continuityAnchors": [
+        "dark archival studio",
+        "golden seed icon",
+        "teal and coral accents",
+        "polished 3D motion design"
+      ],
+      "cameraMotion": "Slow pull-back",
+      "voiceoverText": "Voix et sous-titres s’assemblent ; un contrôle qualité valide le clip final.",
+      "promptWan21": "A vertical editing timeline containing four consistent miniature shots, a clean audio waveform and subtitle bars, with the golden seed icon above; inside the same dark archival studio; the clips snap into one timeline and a single green quality-check light turns on; slow pull-back; balanced amber, teal and coral light; polished cinematic 3D educational motion design, vertical 9:16."
+    }
+  ]
+}
